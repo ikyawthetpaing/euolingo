@@ -36,7 +36,29 @@ Follow these steps to get Euolingo up and running on your local machine:
 3. **Set Up Firebase:**
 
    - Create a Firebase project at [https://console.firebase.google.com/](https://console.firebase.google.com/).
-   - Add your Firebase configuration in `firebase.js`.
+   - Add your Firebase configuration in `lib/firebase.ts`:
+
+     ```ts
+     // lib/firebase.ts
+     import { getApp, getApps, initializeApp } from "firebase/app";
+     import { getAuth } from "firebase/auth";
+     import { getFirestore } from "firebase/firestore";
+
+     const firebaseConfig = {
+       apiKey: "<your-api-key>",
+       authDomain: "<your-auth-domain>",
+       projectId: "<your-project-id>",
+       storageBucket: "<your-storage-bucket>",
+       messagingSenderId: "<your-messaging-sender-id>",
+       appId: "<your-app-id>",
+       measurementId: "<your-measurement-id>",
+     };
+
+     const app = getApps().length ? getApp() : initializeApp(firebaseConfig);
+     export const auth = getAuth(app);
+     export const db = getFirestore(app);
+     export default app;
+     ```
 
 4. **Start the App:**
 

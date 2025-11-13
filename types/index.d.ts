@@ -11,7 +11,11 @@ export type SupportedLanguageCode =
   | "fr"
   | "cn"
   | "ru"
-  | "hi";
+  | "hi"
+  | "tw"
+  | "zu"
+  | "ha"
+  | "sw";
 
 export type Languages = {
   [key in SupportedLanguageCode]: { name: string; flag: string };
