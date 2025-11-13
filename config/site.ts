@@ -4,8 +4,8 @@ const ASSETS_URL =
   "https://raw.githubusercontent.com/ikyawthetpaing/euolingo/main/assets";
 
 export const siteConfig: SiteConfig = {
-  name: "Euolingo",
-  title: "Euolingo: The best way to learn a language",
+  name: "Bantu",
+  title: "Bantu: The best way to learn a language",
   description: "The free, fun, and effective way to learn a language.",
   url: "https://euolingo.vercel.app",
   author: {
