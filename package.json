@@ -1,5 +1,5 @@
 {
-  "name": "euolingo",
+  "name": "bantu",
   "main": "expo-router/entry",
   "version": "1.0.0",
   "scripts": {
@@ -20,11 +20,14 @@
     "@react-native-async-storage/async-storage": "1.18.2",
     "expo": "~49.0.15",
     "expo-av": "~13.4.1",
+    "expo-constants": "~14.4.2",
     "expo-font": "~11.4.0",
     "expo-image": "~1.3.5",
+    "expo-linking": "~5.0.2",
     "expo-router": "^2.0.0",
     "expo-splash-screen": "~0.20.5",
     "expo-status-bar": "~1.6.0",
+    "firebase": "^12.5.0",
     "react": "18.2.0",
     "react-dom": "18.2.0",
     "react-native": "0.72.6",

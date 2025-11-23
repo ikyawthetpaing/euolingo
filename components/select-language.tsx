@@ -5,7 +5,7 @@ import Popover from "react-native-popover-view/dist/Popover";
 import { Placement } from "react-native-popover-view/dist/Types";
 
 import { Text, View } from "@/components/themed";
-import { getLanguage, languages } from "@/config/language";
+import { getLanguage, languages, PRIMARY_LANGUAGE_CODES } from "@/config/language";
 import { layouts } from "@/constants/layouts";
 import { useLanguageCode } from "@/context/language";
 import { useTheme } from "@/context/theme";
@@ -66,8 +66,7 @@ export function SelectLanguage({ excludes }: Props) {
           minWidth: 300,
         }}
       >
-        {Object.keys(languages).map((key, index) => {
-          const code = key as SupportedLanguageCode;
+        {PRIMARY_LANGUAGE_CODES.map((code, index) => {
           const language = languages[code];
 
           if (excludes?.includes(code)) {

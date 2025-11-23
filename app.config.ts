@@ -4,9 +4,9 @@ import { ExpoConfig } from "expo/config";
 // import { ExpoConfig } from '@expo/config-types';
 
 const config: ExpoConfig = {
-  name: "Euolingo",
+  name: "Bantu",
   description: "The free, fun, and effective way to learn a language.",
-  slug: "euolingo",
+  slug: "bantu",
   version: "1.0.0",
   orientation: "portrait",
   icon: "./assets/images/icon.png",

@@ -6,7 +6,7 @@ import { Pressable, ScrollView } from "react-native";
 import { Container } from "@/components/container";
 import { Metadata } from "@/components/metadata";
 import { Text, View } from "@/components/themed";
-import { languages } from "@/config/language";
+import { languages, PRIMARY_LANGUAGE_CODES } from "@/config/language";
 import { colors } from "@/constants/colors";
 import { layouts } from "@/constants/layouts";
 import { getCommonTranslation } from "@/content/translations";
@@ -52,8 +52,7 @@ export default function Register() {
                     breakpoint === "sm" ? layouts.padding : layouts.padding * 2,
                 }}
               >
-                {Object.keys(languages).map((key, index) => {
-                  const code = key as SupportedLanguageCode;
+                {PRIMARY_LANGUAGE_CODES.map((code, index) => {
                   if (languageCode === code) return null;
                   const language = languages[code];
 
